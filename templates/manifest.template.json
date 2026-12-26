@@ -1,0 +1,66 @@
+{
+  "schema": "asset-kit/1",
+  "created": "YYYY-MM-DD",
+  "project": "project-name",
+  "tier": "A",
+  "deliverable": {
+    "type": "poster",
+    "size": "A2 print 300 dpi",
+    "placement": "print",
+    "style": "three to five style words"
+  },
+  "slots": [
+    {
+      "slot_id": "IMG-01",
+      "role": "Hero background",
+      "kind": "image",
+      "spec": {
+        "min_width": 2400,
+        "min_height": 1350,
+        "formats": ["jpg", "png"]
+      },
+      "priority": "must",
+      "status": "needs-review",
+      "origin": "downloaded",
+      "file": "01-images/IMG-01_example.jpg",
+      "source": {
+        "provider": "",
+        "page_url": "",
+        "download_url": "",
+        "title": "",
+        "author": ""
+      },
+      "license": {
+        "name": "UNKNOWN",
+        "url": "",
+        "seen": "",
+        "commercial": false,
+        "modify": false,
+        "attribution_required": false,
+        "attribution_text": ""
+      },
+      "technical": {
+        "bytes": 0,
+        "sha256": "",
+        "media_type": "",
+        "width": null,
+        "height": null
+      },
+      "curation": {
+        "score": 0,
+        "why": "",
+        "alternates_reviewed": 0,
+        "alternates_kept": 0
+      },
+      "notes": "fill source, licence and curation fields, then run kit_tool.py verify"
+    }
+  ],
+  "references": [
+    {
+      "name": "example-project",
+      "path": "references/example-project/",
+      "notes": "palette, typography, composition, mood — study only"
+    }
+  ],
+  "blocked": []
+}

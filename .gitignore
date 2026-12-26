@@ -1,0 +1,22 @@
+# build output
+dist/
+# python
+__pycache__/
+*.pyc
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# secrets & local env (never commit)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*credentials*
+*secret*
+cookies.txt
+# temp
+*.tmp
+*.log
