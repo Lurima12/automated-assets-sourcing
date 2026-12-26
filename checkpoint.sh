@@ -65,7 +65,7 @@ SLUG="$(printf '%s' "$LABEL" | tr '[:upper:]' '[:lower:]' | tr ' ' '-' | tr -cd 
 mkdir -p _checkpoints
 ARCHIVE="_checkpoints/${TS}_${SLUG}.tar.gz"
 
-tar --exclude='./_checkpoints' --exclude='__pycache__' --exclude='*.pyc' -czf "$ARCHIVE" .
+tar --exclude='./_checkpoints' --exclude='./.git' --exclude='./dist' --exclude='__pycache__' --exclude='*.pyc' -czf "$ARCHIVE" .
 SHA="$(sha256sum "$ARCHIVE" | awk '{print $1}')"
 printf '%s  %s\n' "$SHA" "$ARCHIVE" > "${ARCHIVE}.sha256"
 FILES="$(tar -tzf "$ARCHIVE" | grep -vc '/$' || true)"

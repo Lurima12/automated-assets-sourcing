@@ -4,6 +4,10 @@ All notable changes to **Automated Assets Sourcing**. Format based on Keep a Cha
 
 ## [Unreleased]
 
+### Fixed
+
+- `checkpoint.sh` snapshot tar now excludes `.git/` and `dist/` alongside `_checkpoints/` and caches. Checkpoint #6 (taken after `git init`) had included local git metadata; its `.git/config` held only the public HTTPS remote and the noreply identity (`Lurima12@users.noreply.github.com`) — no credentials. Future snapshots stay lean (27 files instead of 97).
+
 ## [1.0.2] — 2026-12-26
 
 ### Added

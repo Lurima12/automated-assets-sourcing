@@ -82,7 +82,8 @@ Built per approved brief: free-for-commercial sources only; browser + API hybrid
 | 2026-12-26 | GitHub push — Automated Assets Sourcing | PUBLIC `https://github.com/Lurima12/automated-assets-sourcing` @ `5973e1a`, main; description + 12 topics + issues + discussions; licence detected MIT |
 | 2026-12-26 | GitHub push — QnA Skills companion | PUBLIC `https://github.com/Lurima12/qna-skills` @ `0eb585d`, main; description + 10 topics + issues + discussions; licence detected MIT |
 | 2026-12-26 | GitHub Releases | AAS `v1.0.2`: zip 40,248 B, tar.gz 32,830 B, SHA256SUMS; QnA `v1.0.0`: zip 6,320 B, tar.gz 4,925 B, SHA256SUMS — all assets present on release pages |
-| 2026-12-26 | checkpoint #6 `./checkpoint.sh "record-public-release"` | recorded in `CHECKPOINTS.md` after this docs update |
+| 2026-12-26 | checkpoint #6 `./checkpoint.sh "record-public-release"` | PASS — archive `_checkpoints/20261226T094030Z_record-public-release.tar.gz`, sha256 `474f74293782…cb41`; **contained 126 `.git/` entries** (post-`git init`) — config clean (public remote + noreply identity only, no credentials); fixed in `checkpoint.sh` |
+| 2026-12-26 | checkpoint #7 `./checkpoint.sh "exclude-git-from-snapshots"` | PASS — tests OK, install in sync, simulation OK; lean snapshot (no `.git/`, no `dist/`); recorded in `CHECKPOINTS.md` |
 
 ## Assumptions
 
