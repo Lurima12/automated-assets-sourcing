@@ -3,9 +3,9 @@
 ```
 STATE
 milestone:      M4 — public release v1.0.2 + companion qna-skills v1.0.0   updated: 2026-12-26   by: opencode agent
-done:           LICENSE, consumer README, .gitignore, pack-release.sh, qna-skills repo prepared
-in flight:      packaging, secret scan, GitHub push + releases
-next:           verify GitHub repo/release URLs; record them in the verification log; final checkpoint
+done:           public repos pushed, releases published (zip+tar.gz+SHA256SUMS), docs recorded, checkpoints #1–#6
+in flight:      none
+next:           optional — live Tier A/B run against a real brief + real provider pages; log refinements
 blocked by:     none
 ```
 
@@ -59,6 +59,8 @@ Built per approved brief: free-for-commercial sources only; browser + API hybrid
 - Strict documentation & checkpoints (D11, R13, C11): every change updates CHANGELOG/PROGRESS/DECISIONS and is snapshotted via `./checkpoint.sh`, gated on tests passing + simulation passing + installed copy in sync.
 - Offline simulation (D12, R14, C12): `simulations/run_simulation.py` replays S1 Tier A, S2 Tier B (unsafe inbox + HTML masquerade), S3 safety gate, S4 generated exception, S5 scorecard on synthetic fixtures against the installed tool; report checked in.
 - Multi-file slots (D13, C13): `extra_files` skipped by `init`, validated for existence + safety by `verify`.
+- Public release (D14–D16, R15, C14–C15): two public repos (`Lurima12/automated-assets-sourcing` v1.0.2, `Lurima12/qna-skills` v1.0.0), MIT © 2026 Lurima12, release assets zip + tar.gz + SHA256SUMS, consumer READMEs, credential-free push.
+- Companion repo `qna-skills` lives at `../qna-skills` (separate git repo) with its own README/LICENSE/CHANGELOG/install.sh, cross-linked from both READMEs.
 
 ## Verification log
 
@@ -73,7 +75,14 @@ Built per approved brief: free-for-commercial sources only; browser + API hybrid
 | 2026-12-26 | `python3 tests/test_kit_tool.py` after extra_files fix | ALL TESTS PASSED |
 | 2026-12-26 | `python3 simulations/run_simulation.py --out /tmp/opencode/aas-sim --report simulations/SIMULATION-REPORT.md` | ALL SCENARIOS PASSED — S1 17/17, S2 8/8, S3 6/6, S4 4/4, S5 3/3 = 38/38; tool = installed kit_tool.py |
 | 2026-12-26 | checkpoint #3 `./checkpoint.sh "offline-simulation-and-extra-files"` | PASS — tests OK, install in sync, simulation OK; archive `_checkpoints/20261226T093433Z_offline-simulation-and-extra-files.tar.gz`, 24 files, sha256 `c48932c7bc63…2f52` |
-| 2026-12-26 | checkpoint #4 `./checkpoint.sh "record-simulation-verification"` | recorded in `CHECKPOINTS.md` after this docs update |
+| 2026-12-26 | checkpoint #4 `./checkpoint.sh "record-simulation-verification"` | PASS — archive `_checkpoints/20261226T093451Z_record-simulation-verification.tar.gz`, 24 files, sha256 `3503c155f4e3…f6ab` |
+| 2026-12-26 | release build `./pack-release.sh` + qna package; `sha256sum -c SHA256SUMS` | PASS — aas zip `fb3f9eea501d…` / tar.gz `37d63f679d74…`; qna zip `19c20ab40d3e…` / tar.gz `e37c8e25fd3e…`; extracted zip: `kit_tool.py --help` ok, `install.sh` installed 11 / 3 files |
+| 2026-12-26 | secret scan of tracked files at HEAD (both repos) | clean — no token/key/private-key/URL-credential patterns; commit author `Lurima12 <Lurima12@users.noreply.github.com>` |
+| 2026-12-26 | checkpoint #5 `./checkpoint.sh "public-release-packaging"` | PASS — tests OK, install in sync, simulation OK; archive `_checkpoints/20261226T093830Z_public-release-packaging.tar.gz`, 27 files, sha256 `796f7acd3507…0e1e` |
+| 2026-12-26 | GitHub push — Automated Assets Sourcing | PUBLIC `https://github.com/Lurima12/automated-assets-sourcing` @ `5973e1a`, main; description + 12 topics + issues + discussions; licence detected MIT |
+| 2026-12-26 | GitHub push — QnA Skills companion | PUBLIC `https://github.com/Lurima12/qna-skills` @ `0eb585d`, main; description + 10 topics + issues + discussions; licence detected MIT |
+| 2026-12-26 | GitHub Releases | AAS `v1.0.2`: zip 40,248 B, tar.gz 32,830 B, SHA256SUMS; QnA `v1.0.0`: zip 6,320 B, tar.gz 4,925 B, SHA256SUMS — all assets present on release pages |
+| 2026-12-26 | checkpoint #6 `./checkpoint.sh "record-public-release"` | recorded in `CHECKPOINTS.md` after this docs update |
 
 ## Assumptions
 

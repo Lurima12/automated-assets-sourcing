@@ -10,3 +10,4 @@ Do not delete old rows; append new ones with `./checkpoint.sh "<label>"`.
 | 3 | 20261226T093433Z | offline-simulation-and-extra-files | `_checkpoints/20261226T093433Z_offline-simulation-and-extra-files.tar.gz` | `c48932c7bc63` | 24 |
 | 4 | 20261226T093451Z | record-simulation-verification | `_checkpoints/20261226T093451Z_record-simulation-verification.tar.gz` | `3503c155f4e3` | 24 |
 | 5 | 20261226T093830Z | public-release-packaging | `_checkpoints/20261226T093830Z_public-release-packaging.tar.gz` | `796f7acd3507` | 27 |
+| 6 | 20261226T094030Z | record-public-release | `_checkpoints/20261226T094030Z_record-public-release.tar.gz` | `474f74293782` | 97 |
